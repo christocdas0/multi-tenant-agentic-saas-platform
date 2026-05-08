@@ -1,0 +1,21 @@
+{
+    "appName": "多租户智能 SaaS 平台",
+    "nav": {
+        "dashboard": "仪表板",
+        "products": "产品",
+        "tenants": "租户",
+        "aiAgent": "AI 代理",
+        "logout": "退出登录"
+    },
+    "common": {
+        "save": "保存",
+        "cancel": "取消",
+        "delete": "删除",
+        "edit": "编辑",
+        "loading": "加载中…",
+        "error": "出现了问题",
+        "noData": "暂无数据",
+        "search": "搜索",
+        "addNew": "新增"
+    }
+}

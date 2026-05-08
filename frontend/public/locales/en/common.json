@@ -1,0 +1,21 @@
+{
+    "appName": "Agentic SaaS Platform",
+    "nav": {
+        "dashboard": "Dashboard",
+        "products": "Products",
+        "tenants": "Tenants",
+        "aiAgent": "AI Agent",
+        "logout": "Logout"
+    },
+    "common": {
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "loading": "Loading…",
+        "error": "Something went wrong",
+        "noData": "No data available",
+        "search": "Search",
+        "addNew": "Add New"
+    }
+}
